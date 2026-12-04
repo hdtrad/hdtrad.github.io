@@ -19,6 +19,7 @@ website:
 
 format:
   html:
+    title-prefix: ""
     theme:
       - cosmo
       - styles/custom.scss
