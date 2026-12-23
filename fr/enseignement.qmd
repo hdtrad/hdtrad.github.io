@@ -73,7 +73,7 @@ format:
           <div class="timeline__body">
             <strong>Méthodes mixtes · Méthodes de recherche</strong>
             <span class="timeline__sub">Master · Africa Business School · UM6P</span>
-            <p>Concevoir des études combinant méthodes qualitatives et quantitatives.</p>
+            <p>Concevoir des études combinant méthodes qualitatives et quantitatives. <a href="https://rm-live.hugotrad1.workers.dev">Site du cours, pour les étudiants inscrits</a></p>
           </div>
         </li>
       </ul>

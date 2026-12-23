@@ -73,7 +73,7 @@ format:
           <div class="timeline__body">
             <strong>Mixed Methods · Research Methods</strong>
             <span class="timeline__sub">Master · Africa Business School · UM6P</span>
-            <p>Designing studies that combine qualitative and quantitative methods.</p>
+            <p>Designing studies that combine qualitative and quantitative methods. <a href="https://rm-live.hugotrad1.workers.dev">Course site, for enrolled students</a></p>
           </div>
         </li>
       </ul>

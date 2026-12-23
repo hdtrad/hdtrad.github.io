@@ -669,7 +669,6 @@ html[dir="rtl"] {
   .cv-request__btn:hover::after { transform: translateX(-3px); }
 
   .hero__top { grid-template-columns: 1fr 156px; }
-  .timeline li { grid-template-columns: 1fr 7rem; }
   .badge-status { margin-left: 0; margin-right: 8px; }
   .project-card__links a { margin-right: 0; margin-left: 20px; }
   .site-header__nav a.is-active::after { left: 0; right: 0; }
