@@ -321,6 +321,62 @@ html[dir="rtl"] .langswitch { right: auto; left: 28px; }
 }
 
 /* ============================================================
+   Student space — button in every header, card on Teaching
+   ============================================================ */
+.site-header__nav { margin-left: auto; }
+.student-btn {
+  display: inline-flex;
+  align-items: center;
+  font-family: var(--sans);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
+  color: #fff;
+  background: var(--accent);
+  border-radius: 5px;
+  padding: 9px 13px;
+  text-decoration: none;
+  transition: background 0.15s ease;
+}
+.student-btn:hover, .student-btn:focus-visible { background: #6F2323; color: #fff; }
+.student-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.student-btn--big { font-size: 15px; padding: 14px 22px; }
+.site-header__student { margin-left: 28px; margin-block: -9px; }
+.student-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  background: var(--paper);
+  border-radius: 8px;
+  padding: 24px 26px;
+  margin: 0 0 56px;
+}
+.student-card .student-card__title {
+  font-family: var(--sans);
+  font-weight: 600;
+  font-size: 19px;
+  letter-spacing: -0.015em;
+  margin: 0 0 6px !important; /* Quarto adds a margin to the first title of a page */
+  padding: 0;
+  border: 0;
+  color: var(--ink);
+}
+.student-card__text { font-family: var(--serif); font-size: 17px; line-height: 1.5; margin: 0; color: var(--ink); }
+.student-card__note { font-family: var(--sans); font-size: 13px; line-height: 1.5; margin: 8px 0 0; color: #5C5751; }
+
+@media (max-width: 640px) {
+  /* first line: name and button, next to the languages; second line: the menu */
+  .site-header { flex-flow: row wrap; align-items: center; justify-content: flex-start; gap: 14px; padding-top: 10px; }
+  .site-header__nav a.is-active::after { bottom: -19px; }
+  .site-header__student { order: 1; margin: 0; padding: 10px 12px; }
+  .site-header__nav { order: 2; margin: 0; flex: 0 0 100%; }
+  .student-card { flex-direction: column; align-items: stretch; gap: 18px; padding: 20px; margin-bottom: 44px; }
+  .student-btn--big { justify-content: center; }
+}
+
+/* ============================================================
    Inner page content
    ============================================================ */
 .inner__title {
@@ -646,6 +702,9 @@ html[dir="rtl"] {
   .tiles--numbered .tiles__num,
   .site-header__brand,
   .site-header__nav,
+  .student-btn,
+  .student-card__title,
+  .student-card__note,
   .timeline__date,
   .timeline__body strong,
   .timeline__body .timeline__sub,
@@ -657,6 +716,7 @@ html[dir="rtl"] {
   .hero__links { font-family: "IBM Plex Sans Arabic", "Segoe UI", sans-serif; }
   .hero__lede,
   .inner__lede,
+  .student-card__text,
   .tiles--numbered p,
   .timeline__body p,
   .paper-list__title,
@@ -672,6 +732,9 @@ html[dir="rtl"] {
   .badge-status { margin-left: 0; margin-right: 8px; }
   .project-card__links a { margin-right: 0; margin-left: 20px; }
   .site-header__nav a.is-active::after { left: 0; right: 0; }
+  .site-header__nav { margin-left: 0; margin-right: auto; }
+  .site-header__student { margin-left: 0; margin-right: 28px; }
+  @media (max-width: 640px) { .site-header__student { margin-right: 0; } }
 
   .inner__h2,
   .lockup__label,

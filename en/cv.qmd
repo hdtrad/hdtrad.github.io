@@ -29,6 +29,7 @@ format:
       <a href="teaching.html">Teaching</a>
       <a href="cv.html" class="is-active">CV</a>
     </nav>
+    <a class="student-btn site-header__student" href="https://espace-cours.hugotrad1.workers.dev/">Student area</a>
   </header>
 
   <article class="inner">

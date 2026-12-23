@@ -29,11 +29,21 @@ format:
       <a href="teaching.html" class="is-active">Teaching</a>
       <a href="cv.html">CV</a>
     </nav>
+    <a class="student-btn site-header__student" href="https://espace-cours.hugotrad1.workers.dev/">Student area</a>
   </header>
 
   <article class="inner">
     <h1 class="inner__title">Teaching</h1>
     <p class="inner__lede">At the intersection of experimental methods, cognitive psychology, and organizational behaviour — at PhD, master, bachelor, and executive levels.</p>
+
+    <section class="student-card" aria-labelledby="student-area">
+      <div>
+        <h2 class="student-card__title" id="student-area">Student area</h2>
+        <p class="student-card__text">Readings, practice sessions, work to hand in and live votes, in one place. First course: Research Methods, from February 2027.</p>
+        <p class="student-card__note">First time: in class, with the code of the day.</p>
+      </div>
+      <a class="student-btn student-btn--big" href="https://espace-cours.hugotrad1.workers.dev/">Sign in</a>
+    </section>
 
     <section class="inner__section">
       <h2 class="inner__h2">Active</h2>
@@ -73,7 +83,7 @@ format:
           <div class="timeline__body">
             <strong>Mixed Methods · Research Methods</strong>
             <span class="timeline__sub">Master · Africa Business School · UM6P</span>
-            <p>Designing studies that combine qualitative and quantitative methods. <a href="https://rm-live.hugotrad1.workers.dev">Course site, for enrolled students</a></p>
+            <p>Designing studies that combine qualitative and quantitative methods.</p>
           </div>
         </li>
       </ul>

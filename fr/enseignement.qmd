@@ -29,11 +29,21 @@ format:
       <a href="enseignement.html" class="is-active">Enseignement</a>
       <a href="cv.html">CV</a>
     </nav>
+    <a class="student-btn site-header__student" href="https://espace-cours.hugotrad1.workers.dev/">Espace étudiants</a>
   </header>
 
   <article class="inner">
     <h1 class="inner__title">Enseignement</h1>
     <p class="inner__lede">À l'intersection des méthodes expérimentales, de la psychologie cognitive et du comportement organisationnel — aux niveaux doctoral, master, licence et exécutif.</p>
+
+    <section class="student-card" aria-labelledby="student-area">
+      <div>
+        <h2 class="student-card__title" id="student-area">Espace étudiants</h2>
+        <p class="student-card__text">Lectures, séances pratiques, travaux à rendre et votes en direct, au même endroit. Premier cours : Méthodes de recherche, à partir de février 2027.</p>
+        <p class="student-card__note">Première connexion : en classe, avec le code du jour.</p>
+      </div>
+      <a class="student-btn student-btn--big" href="https://espace-cours.hugotrad1.workers.dev/">Se connecter</a>
+    </section>
 
     <section class="inner__section">
       <h2 class="inner__h2">En cours</h2>
@@ -73,7 +83,7 @@ format:
           <div class="timeline__body">
             <strong>Méthodes mixtes · Méthodes de recherche</strong>
             <span class="timeline__sub">Master · Africa Business School · UM6P</span>
-            <p>Concevoir des études combinant méthodes qualitatives et quantitatives. <a href="https://rm-live.hugotrad1.workers.dev">Site du cours, pour les étudiants inscrits</a></p>
+            <p>Concevoir des études combinant méthodes qualitatives et quantitatives.</p>
           </div>
         </li>
       </ul>

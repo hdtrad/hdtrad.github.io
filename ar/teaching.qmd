@@ -29,11 +29,21 @@ format:
       <a href="teaching.html" class="is-active">التدريس</a>
       <a href="cv.html">السيرة الذاتية</a>
     </nav>
+    <a class="student-btn site-header__student" href="https://espace-cours.hugotrad1.workers.dev/">فضاء الطلبة</a>
   </header>
 
   <article class="inner">
     <h1 class="inner__title">التدريس</h1>
     <p class="inner__lede">عند تقاطع المناهج التجريبية وعلم النفس المعرفي والسلوك التنظيمي — في مستويات الدكتوراه والماستر والإجازة والتنفيذي.</p>
+
+    <section class="student-card" aria-labelledby="student-area">
+      <div>
+        <h2 class="student-card__title" id="student-area">فضاء الطلبة</h2>
+        <p class="student-card__text">القراءات والحصص التطبيقية والأعمال المطلوب تسليمها والتصويت المباشر، في مكان واحد. المقرر الأول: مناهج البحث، ابتداءً من فبراير 2027.</p>
+        <p class="student-card__note">أول دخول: داخل القسم، برمز اليوم.</p>
+      </div>
+      <a class="student-btn student-btn--big" href="https://espace-cours.hugotrad1.workers.dev/">تسجيل الدخول</a>
+    </section>
 
     <section class="inner__section">
       <h2 class="inner__h2">جارية</h2>
@@ -73,7 +83,7 @@ format:
           <div class="timeline__body">
             <strong>المناهج المختلطة · مناهج البحث</strong>
             <span class="timeline__sub">ماستر · كلية إفريقيا للأعمال · UM6P</span>
-            <p>تصميم دراسات تجمع بين المناهج النوعية والكمّية. <a href="https://rm-live.hugotrad1.workers.dev">موقع المقرّر، للطلاب المسجّلين</a></p>
+            <p>تصميم دراسات تجمع بين المناهج النوعية والكمّية.</p>
           </div>
         </li>
       </ul>
