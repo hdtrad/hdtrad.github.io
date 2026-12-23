@@ -364,7 +364,6 @@ html[dir="rtl"] .langswitch { right: auto; left: 28px; }
   color: var(--ink);
 }
 .student-card__text { font-family: var(--serif); font-size: 17px; line-height: 1.5; margin: 0; color: var(--ink); }
-.student-card__note { font-family: var(--sans); font-size: 13px; line-height: 1.5; margin: 8px 0 0; color: #5C5751; }
 
 @media (max-width: 640px) {
   /* first line: name and button, next to the languages; second line: the menu */
@@ -704,7 +703,6 @@ html[dir="rtl"] {
   .site-header__nav,
   .student-btn,
   .student-card__title,
-  .student-card__note,
   .timeline__date,
   .timeline__body strong,
   .timeline__body .timeline__sub,

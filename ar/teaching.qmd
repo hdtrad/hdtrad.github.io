@@ -39,8 +39,7 @@ format:
     <section class="student-card" aria-labelledby="student-area">
       <div>
         <h2 class="student-card__title" id="student-area">فضاء الطلبة</h2>
-        <p class="student-card__text">القراءات والحصص التطبيقية والأعمال المطلوب تسليمها والتصويت المباشر، في مكان واحد. المقرر الأول: مناهج البحث، ابتداءً من فبراير 2027.</p>
-        <p class="student-card__note">أول دخول: داخل القسم، برمز اليوم.</p>
+        <p class="student-card__text">جميع مقرراتي في مكان واحد. يجد فيه الطلبة وثائقهم ويسلّمون أعمالهم.</p>
       </div>
       <a class="student-btn student-btn--big" href="https://espace-cours.hugotrad1.workers.dev/">تسجيل الدخول</a>
     </section>
