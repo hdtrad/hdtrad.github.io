@@ -57,7 +57,7 @@ format:
         </li>
         <li>
           <p class="paper-list__title">Outcome bias and the persistence of sludge</p>
-          <p class="paper-list__meta"><em>Trad, H.</em> · ورقة قيد الإعداد</p>
+          <p class="paper-list__meta"><em>Trad, H.</em>، Ranjan, R. P.، Strickland, B. · ورقة قيد الإعداد</p>
         </li>
         <li>
           <p class="paper-list__title">The moral foundations of sludge</p>
